@@ -709,5 +709,14 @@
         "date": "2026-06-18",
         "expires": "null",
         "appeal": "n"
+    },
+    {
+        "id": "usr_a4e1f65c-cdeb-415b-844a-441488380064",
+        "name": "AI-Bаrk",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-08",
+        "expires": "null",
+        "appeal": "y"
     }
 ]
