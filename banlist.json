@@ -718,5 +718,14 @@
         "date": "2026-07-08",
         "expires": "null",
         "appeal": "y"
+    },
+    {
+        "id": "usr_f6216e58-9233-4a1d-aa63-efb969806022",
+        "name": "0wellex",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-10",
+        "expires": "null",
+        "appeal": "y"
     }
 ]
