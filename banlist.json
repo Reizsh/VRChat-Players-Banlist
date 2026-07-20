@@ -727,5 +727,77 @@
         "date": "2026-07-10",
         "expires": "null",
         "appeal": "y"
+    },
+    {
+        "id": "usr_c33b745f-b1db-4766-9933-b0763fc0aec0",
+        "name": "-Xentai-",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_d9261f7d-e350-4420-96bb-4b202415cd67",
+        "name": "Iv Kaur",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_5cead4f9-ff51-4148-9901-e6b071164a72",
+        "name": "fash 4a72",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_90601618-b437-405b-b95d-4696f7ecbfa7",
+        "name": "wild cucumber",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_ab7b8221-4ea0-4a2a-853f-c8fe6f91770c",
+        "name": "DarvinRa9",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_9fea9077-edbf-4cf9-8055-f90e1ac19fae",
+        "name": "如尘ruchen",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_47e92953-a619-4cc0-b181-259a8c0bd669",
+        "name": "evgeniiBurger",
+        "type": "ban",
+        "reason": "Propaganda of malware⁄spyware",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_52716d3a-0d64-41a7-ac2f-6f1ad76597e6",
+        "name": "INFINITY089",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-07-21",
+        "expires": "null",
+        "appeal": "y"
     }
 ]
