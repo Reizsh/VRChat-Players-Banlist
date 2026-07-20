@@ -1,8 +1,8 @@
 <div align="center">
 
-# VRChat-players-blacklist
+# VRChat-players-banlist
 
-**A custom blacklist of VRChat players.**
+**A custom banlist of VRChat players.**
 
 </div>
 
@@ -10,15 +10,15 @@
 
 ### Introduction
 
-This is a repository with a custom blacklist of VRChat players and a script to add them.
+This is a repository with a custom banlist of VRChat players and a script to add them.
 
 ---
 
-### About creating a blacklist
+### About creating a banlist
 
 There are bad players in games (like VRChat), so I created this repository.
 
-For ease of use in programs, I created a blacklist in the **json** format.
+For ease of use in programs, I created a banlist in the **json** format.
 
 ---
 
@@ -26,7 +26,7 @@ For ease of use in programs, I created a blacklist in the **json** format.
 
 1. Run the script.
 2. Follow the script instructions.
-3. Save the blacklist data by pressing Ctrl+C.
+3. Save the list by pressing Ctrl+C.
 
 > [!WARNING]
 > If you do not enter complete information about the last player, he will not be recorded.
@@ -51,16 +51,16 @@ You need to submit an appeal in **Issues** of this repository.
 
 ### Rules for filing an appeal:
 
-1. **Check the possibility of filing an appeal for a player who is blacklisted (should be: "appeal": "y")**.
+1. **Check the possibility of filing an appeal for a player included in the banlist (should be: "appeal": "y")**.
 2. Create an issue in this repository.
-3. Write the title "Appeal to remove a player from the blacklist".
+3. Write the title "Appeal to remove a player from the banlist".
 4. Select the "**appeal**" label.
-5. First, **write the player ID and the reason for being blacklisted**.
-6. Write, why this player did what he was for blacklisted.
-7. **Check the correct spelling of issue** and submit it.
+5. **Include the banned player's ID and the official ban reason from the list**.
+6. **Provide a truthful explanation of the incident**.
+7. **Review your completed appeal** and submit it.
 
 ---
 
 ### License
 
-VRChat-players-blacklist is licensed under the [GNU General Public License v3](http://www.gnu.org/copyleft/gpl.html)
+VRChat-players-banlist is licensed under the [GNU General Public License v3](http://www.gnu.org/copyleft/gpl.html)
