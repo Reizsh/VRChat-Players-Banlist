@@ -1,8 +1,8 @@
 <div align="center">
 
-# VRChat-players-banlist
+# VRChat-Players-Banlist
 
-**A custom banlist of VRChat players.**
+**A custom banlist of VRChat players**
 
 </div>
 
@@ -10,13 +10,13 @@
 
 ### Introduction
 
-This is a repository with a custom banlist of VRChat players and a script to add them.
+This is a repository with a custom banlist of players from VRChat and a script to add them.
 
 ---
 
 ### About creating a banlist
 
-There are bad players in games (like VRChat), so I created this repository.
+In games (like VRChat) have bad players, so I created this repository.
 
 For ease of use in programs, I created a banlist in the **json** format.
 
@@ -49,7 +49,7 @@ You need to submit an appeal in **Issues** of this repository.
 
 ---
 
-### Rules for filing an appeal:
+### Rules for filing an appeal
 
 1. **Check the possibility of filing an appeal for a player included in the banlist (should be: "appeal": "y")**.
 2. Create an issue in this repository.
@@ -63,4 +63,4 @@ You need to submit an appeal in **Issues** of this repository.
 
 ### License
 
-VRChat-players-banlist is licensed under the [GNU General Public License v3](http://www.gnu.org/copyleft/gpl.html)
+VRChat-Players-Banlist is licensed under the [GNU General Public License v3](http://www.gnu.org/copyleft/gpl.html)
