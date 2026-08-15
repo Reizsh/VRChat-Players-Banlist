@@ -53,7 +53,6 @@ def get_valid_date(prompt, default=None):
 
 def main():
     banlist = load_banlist()
-    print("Script initialized.")
     print("Please enter the required information for each new entry.")
     print("-" * 56)
 
