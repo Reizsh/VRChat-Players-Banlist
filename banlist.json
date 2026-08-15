@@ -162,15 +162,6 @@
         "appeal": "y"
     },
     {
-        "id": "usr_dc4643c7-5137-438a-8636-2df3daa83b9e",
-        "name": "YUNGPASHKEVICH 3b9e",
-        "type": "kick",
-        "reason": "Muted for no reason",
-        "date": "2026-06-07",
-        "expires": "null",
-        "appeal": "y"
-    },
-    {
         "id": "usr_5b73b742-6295-41c6-8fc9-ffa1e4eef39c",
         "name": "Seemvol",
         "type": "kick",
@@ -334,7 +325,7 @@
     },
     {
         "id": "usr_3da0a0fb-a5dd-43e3-9cf9-a08b136ac162",
-        "name": "FISH6769",
+        "name": "-_FISH_-",
         "type": "ban",
         "reason": "Causes game crashes in other players",
         "date": "2026-06-07",
@@ -356,8 +347,8 @@
         "type": "ban",
         "reason": "Abused other players",
         "date": "2026-06-07",
-        "expires": "2036-06-07",
-        "appeal": "y"
+        "expires": "null",
+        "appeal": "n"
     },
     {
         "id": "usr_6fc8be4f-881f-440d-b205-eb1c10f24d00",
@@ -786,7 +777,7 @@
         "id": "usr_47e92953-a619-4cc0-b181-259a8c0bd669",
         "name": "evgeniiBurger",
         "type": "ban",
-        "reason": "Propaganda of malware⁄spyware",
+        "reason": "Propaganda of malware/spyware",
         "date": "2026-07-21",
         "expires": "null",
         "appeal": "n"
@@ -798,6 +789,276 @@
         "reason": "Muted for no reason",
         "date": "2026-07-21",
         "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_c62494a8-801d-4df1-9d88-835933e2f90f",
+        "name": "SilentStorm213",
+        "type": "ban",
+        "reason": "Propaganda of malware/spyware",
+        "date": "2026-08-01",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_11df3936-c0e6-4ea8-a1d9-27aec5511c14",
+        "name": "Shimozaki Mori",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-01",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_31ad5731-385f-46f7-b3d6-393c7c2cd9e2",
+        "name": "Ember Paw",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-01",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_e56b3e9a-5cd2-43e8-a842-47ddba2e86aa",
+        "name": "Siwa․",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-01",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_5dff6f84-fc5d-4e32-897d-137d86533b9b",
+        "name": "Ｃｈｉｈｉｒｏ",
+        "type": "ban",
+        "reason": "Muted everyone for no reason",
+        "date": "2026-08-01",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_e9bd2731-8220-4239-934b-534886f134d9",
+        "name": "Suzumu Tainak",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-01",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_25ff8f39-00e4-4073-9709-ecca560b5487",
+        "name": "Zwei FOSS",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_b78e5a1e-91b8-4037-bc47-a58268c9652a",
+        "name": "༺«Oda_911»༻",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_43d919a7-0649-432c-b3cc-1f21e5233253",
+        "name": "flairy111 3253",
+        "type": "ban",
+        "reason": "Abused other players",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_f51f8f33-aab6-4624-9d53-4cd50c709002",
+        "name": "VadimatorMan 9002",
+        "type": "mute",
+        "reason": "Plays annoying sounds in voice chat",
+        "date": "2026-08-16",
+        "expires": "2036-08-16",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_1f79b511-a629-4ecf-9558-9863eea07c5c",
+        "name": "Ivu_tan_nya",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_9a3daa64-15cc-4eb4-85be-6ba668a8ef4e",
+        "name": "ПириЖов",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_c88a7c85-23f3-4d2d-a77e-93887c1ba5a7",
+        "name": "Xyligan17",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_32e450f8-3d4f-4508-80e2-d2eb1c716270",
+        "name": "XM77",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_9afcb7a5-1d6a-47c3-805b-230d05a15abc",
+        "name": "Ṧata₦",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_03d211f5-c76f-4c27-9232-a5f3b67f55d7",
+        "name": "ZhU4Ka",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_98e44419-cb33-41af-87ae-c422bee5973c",
+        "name": "oSDraGoNSo",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_376a2c55-a530-4a83-aa97-826ca1b7aea9",
+        "name": "квафзи",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_e688c32d-bf38-40a5-a616-82cc8ef56c24",
+        "name": "Theivori",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_f177379f-da64-427b-9878-ffc7cb8ad8e4",
+        "name": "Tylenchik5874",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_ce93ed2c-829a-4079-ba79-221da86eb42c",
+        "name": "~Xisy~",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_78c7e82c-6f9d-4119-a4d8-125e8d564bbe",
+        "name": "kugolove",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_d3e4702a-0b86-46cf-8e92-0d1e1ec79ec4",
+        "name": "0NDA_ANDAR",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_193bcf42-4c93-420b-89b2-cd375f5767f5",
+        "name": "VLΑD",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_d9f2e189-0ac5-4dcf-9a25-6290c72efa09",
+        "name": "DDNeTWK fa09",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_a7ed659a-e773-4be0-a670-6bf43bf9ebca",
+        "name": "Вадя Форбс",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_6d159e39-8ff1-454f-b060-0e04af849c11",
+        "name": "Protogen586",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_e8e4ea81-3620-40c1-965f-20b6cde6ce0f",
+        "name": "FoxLiveGames",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_b86fab0b-b4a2-45e4-a68e-c4424b249e74",
+        "name": "Dahusnim",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-08-16",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_a0df0d8c-dd44-4ae5-a36c-3eb01dead349",
+        "name": "zxcмаксон d349",
+        "type": "mute",
+        "reason": "Plays annoying sounds in voice chat",
+        "date": "2026-08-16",
+        "expires": "2031-08-16",
         "appeal": "y"
     }
 ]
