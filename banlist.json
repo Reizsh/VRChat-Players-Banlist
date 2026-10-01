@@ -299,11 +299,11 @@
     {
         "id": "usr_a275455c-bc2c-4fc7-84e5-da42e7f38c44",
         "name": "BlazeEscape",
-        "type": "kick",
-        "reason": "Muted for no reason",
-        "date": "2026-06-07",
+        "type": "ban",
+        "reason": "Repeatedly muting for no reason",
+        "date": "2026-09-27",
         "expires": "null",
-        "appeal": "y"
+        "appeal": "n"
     },
     {
         "id": "usr_5a6d5090-b516-4ba0-b978-495bba9e6fec",
@@ -920,11 +920,11 @@
     {
         "id": "usr_9afcb7a5-1d6a-47c3-805b-230d05a15abc",
         "name": "Ṧata₦",
-        "type": "kick",
-        "reason": "Muted for no reason",
-        "date": "2026-08-16",
+        "type": "ban",
+        "reason": "Repeatedly muting for no reason",
+        "date": "2026-09-27",
         "expires": "null",
-        "appeal": "y"
+        "appeal": "n"
     },
     {
         "id": "usr_03d211f5-c76f-4c27-9232-a5f3b67f55d7",
@@ -1059,6 +1059,204 @@
         "reason": "Plays annoying sounds in voice chat",
         "date": "2026-08-16",
         "expires": "2031-08-16",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_2236d3b2-4d4e-424c-8c56-7ef9209d36d7",
+        "name": "_88M_",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_6f9cc14f-f1e1-4b72-b2ca-1f0bb6d548f4",
+        "name": "ыгорь",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_9021f88c-3470-4a4f-826b-eb2584ac893b",
+        "name": "MonoDekma_ceb27",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_bd7d595b-b692-4de6-a839-b03523734d93",
+        "name": "ShawarmaXXL",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_879adeb6-8396-44a7-bb26-33ae4cf7fa91",
+        "name": "STIMURTOP",
+        "type": "mute",
+        "reason": "Plays annoying sounds in voice chat",
+        "date": "2026-09-27",
+        "expires": "2031-09-27",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_31503e53-301f-4c5f-a5ef-1175d2ff05da",
+        "name": "perliton",
+        "type": "mute",
+        "reason": "Plays annoying sounds in voice chat",
+        "date": "2026-09-27",
+        "expires": "2032-09-27",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_93caa543-92a0-40a3-bafc-e96c2c8cba70",
+        "name": "курт рассел",
+        "type": "ban",
+        "reason": "Abused other players",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_2a23fe8a-f929-486d-9ba3-b2a6b30c0d36",
+        "name": "аkane oath",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_689257a2-bb50-4144-9dd6-b73d8cf83f56",
+        "name": "7karma7",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_6e3b8120-7d48-4a46-a461-a5e294471388",
+        "name": "pepewakapew",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_d4524b05-b54f-4ba3-b58c-db9d2949a1f7",
+        "name": "Хочу беляшь",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_2bf5bdd0-439a-4da0-bd0b-a3209c6db913",
+        "name": "KellyKriss",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_eb109a6a-8d5d-443f-8645-6f48af2101d0",
+        "name": "DANTALION172",
+        "type": "mute",
+        "reason": "Plays annoying sounds in voice chat",
+        "date": "2026-09-27",
+        "expires": "2036-09-27",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_cb75d352-ad3a-4ec5-9914-1315589f090b",
+        "name": "Drakonchik0924",
+        "type": "ban",
+        "reason": "Abused other players",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_ddba4dbf-9b25-403f-b91a-1df8ad40617d",
+        "name": "ElectricSalmon1271 617d",
+        "type": "ban",
+        "reason": "Repeatedly muting for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_c4a691cc-c6f0-4d34-913e-e774afabf1ca",
+        "name": "AIZAK",
+        "type": "ban",
+        "reason": "Repeatedly muting for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_1c3f9bb2-88aa-4430-997f-e2e2f4c8900d",
+        "name": "ishaaak",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_483be750-3e9f-4197-86c7-fdf66f4cd5e0",
+        "name": "ШуршаПакетный",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_a84eb5a5-4850-41c7-8026-299c0df8fcbf",
+        "name": "Artemka1105 fcbf",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_bb2dccc6-a49e-47bf-98f3-47cc9cfbffb5",
+        "name": "Offenstur",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_3462680f-0e5b-4381-b9cc-eb621f631cca",
+        "name": "MrDranik",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_ba426799-5025-4121-bc33-c7d26bf413d9",
+        "name": "VampirKat",
+        "type": "kick",
+        "reason": "Muted for no reason",
+        "date": "2026-09-27",
+        "expires": "null",
         "appeal": "y"
     }
 ]
