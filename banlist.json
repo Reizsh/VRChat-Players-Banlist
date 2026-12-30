@@ -298,7 +298,7 @@
     },
     {
         "id": "usr_a275455c-bc2c-4fc7-84e5-da42e7f38c44",
-        "name": "BlazeEscape",
+        "name": "BlazeEscort",
         "type": "ban",
         "reason": "Repeated abuse of the mute function",
         "date": "2026-09-27",
@@ -595,7 +595,7 @@
     },
     {
         "id": "usr_b5e44bd0-db6b-4fa7-9204-f801ef34a868",
-        "name": "Aluminetri",
+        "name": "?Alumi?",
         "type": "kick",
         "reason": "Abuse of the mute function",
         "date": "2026-06-16",
@@ -1265,6 +1265,123 @@
         "type": "kick",
         "reason": "Abuse of the mute function",
         "date": "2026-12-06",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_801615cb-4bb9-408c-8df7-83d252301a00",
+        "name": "xSEnK0sh",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_175a8cf7-ef9b-48d3-9fb4-6899db637ba3",
+        "name": "Данчиков ［ILY］ 7ba3",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_585530ce-26ef-42c7-98b3-eff5c1742631",
+        "name": "Espada1199 2631",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_a36711eb-a026-44f1-b693-41f6471b556d",
+        "name": "сырочекк",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_0c952aa6-47c2-4e13-ac02-e7a564d50350",
+        "name": "༒_KILLA_༒",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_a5221c5e-e065-4e33-9bc7-cc255d34653b",
+        "name": "66faceless66",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_d4d8f08a-e6b4-4279-a9e1-12d7fc386bde",
+        "name": "Samb1k",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_72069507-95a4-4743-bb22-0a1725509b77",
+        "name": "_счастливчик_",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_e43cb1e9-a692-4180-b6d1-680c55d47de2",
+        "name": "ЭЛИТä",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_1d51c50e-1fed-418c-bbe6-589549e2c54a",
+        "name": "Zefirka TwT",
+        "type": "ban",
+        "reason": "Abused other players",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "n"
+    },
+    {
+        "id": "usr_e5f1ab93-62a8-44d6-addb-33baed8b4398",
+        "name": "marusay25",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_47df149d-66e1-4089-8044-70abf3f923f1",
+        "name": "ZestialHellLord",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
+        "expires": "null",
+        "appeal": "y"
+    },
+    {
+        "id": "usr_ce0927ff-efd1-4276-b49b-a0663ac44fdb",
+        "name": "Lonsi",
+        "type": "kick",
+        "reason": "Abuse of the mute function",
+        "date": "2026-12-31",
         "expires": "null",
         "appeal": "y"
     }
